@@ -40,7 +40,7 @@ apt-get update && apt-get upgrade -y
 ### 3. Baixe e execute o instalador
 
 ```bash
-wget -O install.sh https://raw.githubusercontent.com/atendimento0008/discadora/main/install.sh
+wget -O install.sh https://raw.githubusercontent.com/gerenciag473-design/discadora-backup/main/install.sh
 bash install.sh br
 ```
 
@@ -150,7 +150,7 @@ Os sons PT-BR são instalados automaticamente. Para reinstalar manualmente:
 
 ```bash
 cd /var/lib/asterisk/sounds
-wget https://raw.githubusercontent.com/atendimento0008/discadora/main/Disc-OS-Sounds-1.0-pt_BR.tar.gz
+wget https://raw.githubusercontent.com/gerenciag473-design/discadora-backup/main/Disc-OS-Sounds-1.0-pt_BR.tar.gz
 tar -xzf Disc-OS-Sounds-1.0-pt_BR.tar.gz
 ```
 
